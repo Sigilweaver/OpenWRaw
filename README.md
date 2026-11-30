@@ -15,6 +15,8 @@ Rust and Python reader for the Waters MassLynx RAW mass spectrometry
 data format. Cross-platform (Linux, macOS, Windows), with no native or
 system dependencies.
 
+If OpenWRaw is useful to you, starring the repo helps other people find it.
+
 Documentation: [sigilweaver.app/openwraw/docs](https://sigilweaver.app/openwraw/docs)
 
 ## Install
